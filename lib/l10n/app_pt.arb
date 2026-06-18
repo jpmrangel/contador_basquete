@@ -1,0 +1,10 @@
+{
+  "appTitle": "Placar de Basquete",
+  "teamOne": "Time 1",
+  "teamTwo": "Time 2",
+  "freeThrow": "Lance Livre",
+  "twoPoints": "2 Pontos",
+  "threePoints": "3 Pontos",
+  "undo": "Voltar Lance",
+  "score": "Placar"
+}

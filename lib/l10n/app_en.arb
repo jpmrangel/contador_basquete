@@ -1,0 +1,10 @@
+{
+  "appTitle": "Basketball Score",
+  "teamOne": "Team 1",
+  "teamTwo": "Team 2",
+  "freeThrow": "Free Throw",
+  "twoPoints": "2 Points",
+  "threePoints": "3 Points",
+  "undo": "Undo Last Action",
+  "score": "Score"
+}
